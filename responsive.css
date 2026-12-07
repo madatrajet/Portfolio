@@ -1,0 +1,17 @@
+@media (max-width: 900px) {
+    .hero { flex-direction: column; padding: 50px 6%; text-align: center; }
+    .hero-content { max-width: 100%; }
+    .hero-content h1 { font-size: 42px; }
+    .hero-buttons { justify-content: center; }
+    .hero-image { width: 80%; }
+}
+
+@media (max-width: 768px) {
+    .contact { padding: 70px 6%; }
+    .contact-container { grid-template-columns: 1fr; gap: 40px; }
+    .contact-header h2 { font-size: 32px; }
+    .contact-form { padding: 25px; }
+    .social-floating { gap: 8px; }
+    .social-icon, .social-icon:hover { width: 42px; height: 42px; justify-content: center; padding: 0; border-radius: 10px 0 0 10px; font-size: 18px; }
+    .social-icon span { display: none; }
+}
