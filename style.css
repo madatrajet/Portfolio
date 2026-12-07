@@ -94,3 +94,6 @@ header { width: 100%; padding: 20px 8%; }
 
 /* PIED DE PAGE */
 footer { padding: 25px 8%; text-align: center; color: #777; }
+.logo-link img {border-radius: 18px;}
+.hero-image img {border-radius: 25px;}
+.about-image img {border-radius: 25px;}
