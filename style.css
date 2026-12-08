@@ -23,7 +23,7 @@ header { width: 100%; padding: 20px 8%; }
 .hero-content p { margin-bottom: 30px; color: #666; font-size: 17px; line-height: 1.8; }
 .hero-buttons { display: flex; gap: 15px; }
 .btn-primary, .btn-secondary { padding: 14px 25px; border-radius: 8px; font-weight: bold; transition: .3s; }
-.btn-primary { background: #6C63FF; color: white; }
+.btn-primary { background: black; color: white; }
 .btn-primary:hover, .contact-button:hover { transform: translateY(-3px); }
 .btn-secondary { border: 2px solid #6C63FF; color: #6C63FF; }
 .btn-secondary:hover { background: #6C63FF; color: white; }
